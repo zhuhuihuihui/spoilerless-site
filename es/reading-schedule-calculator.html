@@ -1,0 +1,96 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de calendario de lectura para clubs (gratis)</title>
+<meta name="description" content="Crea gratis el calendario de lectura de tu club: indica los capítulos y la fecha de inicio, elige capítulos por semana o una fecha final y obtén un plan semana a semana.">
+<meta name="apple-itunes-app" content="app-id=6847465031">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Calculadora de calendario de lectura para clubs (gratis)"><meta property="og:description" content="Crea gratis el calendario de lectura de tu club: indica los capítulos y la fecha de inicio, elige capítulos por semana o una fecha final y obtén un plan semana a semana.">
+<meta property="og:url" content="https://scottzhu.com/spoilerless-site/es/reading-schedule-calculator.html"><meta property="og:image" content="https://scottzhu.com/spoilerless-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculadora de calendario de lectura para clubs (gratis)">
+<meta name="twitter:description" content="Crea gratis el calendario de lectura de tu club: indica los capítulos y la fecha de inicio, elige capítulos por semana o una fecha final y obtén un plan semana a semana."><meta name="twitter:image" content="https://scottzhu.com/spoilerless-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/spoilerless-site/es/reading-schedule-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/spoilerless-site/reading-schedule-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/spoilerless-site/de/reading-schedule-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/spoilerless-site/es/reading-schedule-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/spoilerless-site/fr/reading-schedule-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/spoilerless-site/ja/reading-schedule-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/spoilerless-site/ko/reading-schedule-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/spoilerless-site/zh-hans/reading-schedule-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/spoilerless-site/zh-hant/reading-schedule-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/spoilerless-site/reading-schedule-calculator.html"><meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css"><!--sz-head--><link rel="stylesheet" href="/assets/sz.css"><script>document.documentElement.classList.add("sz-wait");setTimeout(function(){document.documentElement.classList.remove("sz-wait")},2000)</script><!--/sz-head-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de calendario de lectura para clubs de lectura", "url": "https://scottzhu.com/spoilerless-site/es/reading-schedule-calculator.html", "description": "Crea gratis el calendario de lectura de tu club: indica los capítulos y la fecha de inicio, elige capítulos por semana o una fecha final y obtén un plan semana a semana.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requiere JavaScript.", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}, "inLanguage": "es"}</script>
+<style>
+.tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px 16px}
+.tool .grid label{display:flex;flex-direction:column;gap:6px}.tool [hidden]{display:none!important}
+.tool .seg{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+.tool .seg label{display:flex;align-items:center;gap:6px;border:1px solid;padding:8px 12px}
+.tool table{width:100%;border-collapse:collapse;margin-top:14px}.tool th,.tool td{text-align:left;padding:8px 10px;border-bottom:1px solid}
+.tool .sum{font-size:17px;margin:16px 0 0}
+</style>
+</head><body class="sz" data-app="spoilerless"><!--sz-bar--><header class="sz-bar"><div class="sz-wrap"><a class="sz-brand" href="/"><span class="sz-mark">SZ</span>Scott Zhu</a><nav aria-label="Site"><a class="sz-hide" href="/apps.html">Apps</a><a class="sz-hide" href="/apps.html#tools">Herramientas gratis</a><a class="sz-cta" href="/#hello">Contacto</a></nav></div></header><!--/sz-bar--><main>
+<nav><a href="./">Spoilerless</a><a href="reading-schedule-calculator.html">Calculadora de lectura</a><a href="book-club-without-spoilers.html">Guía sin spoilers</a><a href="../support">Soporte</a><a href="../privacy">Privacidad</a><a href="../terms">Términos</a></nav>
+<p class="k">Herramienta gratis · funciona en el navegador</p>
+<h1>Calculadora de calendario de lectura para clubs</h1>
+<p>Indica cuántos capítulos tiene el libro y cuándo empieza tu club. Elige un ritmo en capítulos por semana, o la fecha en la que queréis terminar, y obtén un plan semana a semana que puedes pegar en el chat del grupo.</p>
+
+<section class="tool" aria-label="Calculadora de calendario de lectura">
+<div class="grid">
+<label>Capítulos del libro<input type="number" id="ch" min="1" max="999" value="24" inputmode="numeric"></label>
+<label>La primera semana empieza<input type="date" id="start"></label>
+</div>
+<fieldset class="seg"><legend>Planificar por</legend>
+<label><input type="radio" name="mode" value="pace" checked> Capítulos por semana</label>
+<label><input type="radio" name="mode" value="date"> Fecha final</label>
+</fieldset>
+<div class="grid">
+<label id="paceL">Capítulos por semana<input type="number" id="pace" min="1" max="999" value="3" inputmode="numeric"></label>
+<label id="endL" hidden>Terminar antes del<input type="date" id="end"></label>
+</div>
+<p class="sum" id="sum" aria-live="polite"></p>
+<table><thead><tr><th>Semana</th><th>Leer antes del</th><th>Hasta el capítulo</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="row" style="margin-top:14px"><button type="button" id="copy">Copiar el plan como texto</button></div>
+<p class="note" id="copied" aria-live="polite"></p>
+</section>
+
+<h2>Cómo funciona el calendario</h2>
+<p>Cada semana termina 6 días después de empezar, y para entonces el club debería haber leído hasta el capítulo de esa semana. Con 24 capítulos a 3 por semana empezando un lunes, la semana 1 vence el domingo en el capítulo 3, la semana 2 en el capítulo 6, y el libro se termina al final de la semana 8. La última semana puede tener menos capítulos si las cuentas no salen exactas.</p>
+<p>Si planificas por fecha final, la calculadora cuenta las semanas desde la fecha de inicio hasta esa fecha y redondea el ritmo hacia arriba, para que el club nunca termine tarde. Después, el plan muestra cuándo terminaréis de verdad, que puede ser unos días antes de vuestra fecha.</p>
+<h2>Cómo elegir el ritmo</h2>
+<ul><li>La mayoría de las novelas van bien a 2 a 5 capítulos por semana. Con capítulos largos (más de 40 páginas), mejor 1 o 2.</li>
+<li>Elige el ritmo que pueda seguir el lector habitual más lento, no el más rápido.</li>
+<li>Quedad al final de cada semana y hablad del libro solo hasta el capítulo de esa semana.</li>
+<li>Para mantener la conversación sin spoilers entre reuniones, lee <a href="book-club-without-spoilers.html">cómo llevar un club de lectura sin spoilers</a>.</li></ul>
+<h2>El mismo plan en la app</h2>
+<p>Spoilerless usa este mismo calendario. El propietario del club fija los capítulos por semana, y cada miembro ve «Esta semana: hasta el capítulo N de M» y si va adelantado o atrasado. Los mensajes quedan ocultos, en el servidor, para quien aún no ha llegado a ese capítulo, así que los lectores rápidos pueden comentar sin destripar nada al resto del club.</p>
+<div class="cta"><p><strong>Spoilerless</strong>: la versión completa para iPhone. Un club de lectura con un capítulo objetivo cada semana, donde cada lector solo ve la conversación hasta el capítulo que ha terminado. Empieza gratis.</p><p><a class="btn" href="https://apps.apple.com/app/id6847465031?ct=web-spoilerless-tool-es">Descargar en el App Store</a></p></div>
+<p><a href="./">← Spoilerless, la app de club de lectura</a></p>
+<footer>© 2026 Scott Zhu (nombre de desarrollador en el App Store: 建慧 朱) · <a href="../privacy">Privacidad</a> · <a href="../support">Soporte</a> · <a href="../terms">Términos</a> · <a href="https://scottzhu.com/apps.html">Más apps</a><!--langs--><br><span class="langs"><a href="../reading-schedule-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/reading-schedule-calculator.html" hreflang="de" lang="de">Deutsch</a> · <span lang="es" aria-current="page">Español</span> · <a href="../fr/reading-schedule-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/reading-schedule-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/reading-schedule-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/reading-schedule-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/reading-schedule-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var DAY=864e5;
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function parse(v){if(!v)return null;var p=v.split("-");return new Date(+p[0],p[1]-1,+p[2])}
+function addDays(d,n){var r=new Date(d);r.setDate(r.getDate()+n);return r}
+function fmt(d){return d.toLocaleDateString(document.documentElement.lang,{weekday:"short",month:"short",day:"numeric",year:"numeric"})}
+var today=new Date();today=new Date(today.getFullYear(),today.getMonth(),today.getDate());
+$("start").value=iso(today);$("end").value=iso(addDays(today,55));
+var plan=[];
+function mode(){return document.querySelector('input[name=mode]:checked').value}
+function calc(){
+ var ch=Math.floor(+$("ch").value),s=parse($("start").value),m=mode();
+ $("paceL").hidden=m!=="pace";$("endL").hidden=m!=="date";
+ plan=[];$("rows").innerHTML="";
+ if(!(ch>0)||!s){$("sum").textContent="Indica los capítulos y una fecha de inicio.";return}
+ var pace;
+ if(m==="pace"){pace=Math.floor(+$("pace").value);if(!(pace>0)){$("sum").textContent="Indica los capítulos por semana (1 o más).";return}}
+ else{var e=parse($("end").value);if(!e||e<s){$("sum").textContent="Elige una fecha final igual o posterior a la de inicio.";return}
+  var weeks=Math.max(1,Math.floor((Math.round((e-s)/DAY)+1)/7));pace=Math.ceil(ch/weeks)}
+ var n=Math.ceil(ch/pace);
+ if(n>520){$("sum").textContent="Ese plan dura más de 10 años. Prueba un ritmo más rápido.";return}
+ for(var w=1;w<=n;w++){var due=addDays(s,w*7-1),to=Math.min(ch,w*pace);plan.push([w,due,to]);
+  var tr=document.createElement("tr");[String(w),fmt(due),String(to)].forEach(function(t){var td=document.createElement("td");td.textContent=t;tr.appendChild(td)});$("rows").appendChild(tr)}
+ $("sum").textContent=pace+" capítulo"+(pace>1?"s":"")+" por semana, "+n+" semana"+(n>1?"s":"")+": terminaréis el "+fmt(plan[n-1][1])+".";
+}
+["ch","start","pace","end"].forEach(function(i){$(i).addEventListener("input",calc)});
+document.querySelectorAll('input[name=mode]').forEach(function(r){r.addEventListener("change",calc)});
+$("copy").addEventListener("click",function(){
+ if(!plan.length)return;
+ var t="Calendario de lectura ("+$("ch").value+" capítulos)\n"+plan.map(function(p){return "Semana "+p[0]+" (antes del "+fmt(p[1])+"): hasta el capítulo "+p[2]}).join("\n");
+ navigator.clipboard.writeText(t).then(function(){$("copied").textContent="Copiado."},function(){$("copied").textContent="No se ha podido copiar; selecciona la tabla."});
+});
+calc();
+})();
+</script>
+<!--sz-js--><script src="/assets/sz.js"></script><!--/sz-js--></body></html>
